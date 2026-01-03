@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: e25749370c023f94283b06aa7acb3be4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - spriteRenderer: {fileID: 5131620814914082204, guid: 8e7c01148be5eeb4f8521d3528739411, type: 3}
+  - animator: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
